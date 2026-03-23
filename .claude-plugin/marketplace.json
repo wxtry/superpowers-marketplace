@@ -1,0 +1,22 @@
+{
+  "name": "wxtry-superpowers",
+  "owner": {
+    "name": "wxtry"
+  },
+  "metadata": {
+    "description": "Custom superpowers fork with persistent validator pool (PR #578)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/wxtry/superpowers.git"
+      },
+      "description": "Superpowers fork: Phase 1 mandatory evidence + Phase 2 persistent validator pool (team mode)",
+      "version": "5.0.5",
+      "strict": true
+    }
+  ]
+}
